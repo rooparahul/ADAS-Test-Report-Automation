@@ -1,0 +1,25 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>ADAS Test Report</title>
+<style>
+body {font-family: Arial; margin: 40;}
+h1 {color: #007acc;}
+table {border-collapse: collapse; width: 100%;}
+th, td {border: 1 solid #ccc; padding: 8px; text-align: center;}
+</style>
+</head>
+<body>
+<h1>ADAS Test Automation Report</h1>
+<p><b>Generated On:</b> {{ date }}</p>
+<h2>Summary</h2>
+<table>
+{% for k, v in summary.items() %}
+<tr><th>{{ k }}</th><td>{{ v }}</td></tr>
+{% endfor %}
+</table>
+<h2>Top Alerts</h2>
+<p>Total Alerts: {{ alerts|length }}</p>
+</body>
+</html>
